@@ -1,0 +1,762 @@
+{
+ "spark": "3.5.4",
+ "batches": [
+  {
+   "batch": 1,
+   "new_files": 288,
+   "lines": 2526835,
+   "readable_events": 2521696,
+   "duplicates_in_batch": 24691,
+   "rejects": 5139,
+   "merge_inserted": 2497005,
+   "merge_already_there": 0,
+   "silver_version": 1
+  },
+  {
+   "batch": 2,
+   "new_files": 94,
+   "lines": 678033,
+   "readable_events": 676734,
+   "duplicates_in_batch": 6716,
+   "rejects": 1299,
+   "merge_inserted": 669868,
+   "merge_already_there": 150,
+   "silver_version": 2
+  },
+  {
+   "batch": 3,
+   "new_files": 0,
+   "lines": 0
+  }
+ ],
+ "timings_s": {
+  "bronze_batch_1": 17.6,
+  "silver_batch_1": 55.8,
+  "bronze_batch_2": 5.0,
+  "silver_batch_2": 22.8,
+  "bronze_batch_3": 1.1,
+  "optimize": 13.4,
+  "time_travel": 3.4,
+  "gold": 13.2,
+  "model": 14.3,
+  "report": 6.8,
+  "total": 153.9,
+  "generate": 30.5
+ },
+ "optimize": {
+  "files_before": 7,
+  "files_after": 6
+ },
+ "silver_rows": 3166873,
+ "bronze_rows": 3204868,
+ "time_travel": {
+  "0": 0,
+  "1": 2497005,
+  "2": 3166873,
+  "3": 3166873
+ },
+ "gold": {
+  "player_daily": 4157,
+  "player_features": 998,
+  "economy_daily": 30
+ },
+ "model": {
+  "train_players": 696,
+  "test_players": 302,
+  "test_bots": 34,
+  "auc_roc": 1.0,
+  "auc_pr": 1.0,
+  "model": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0,
+   "tn": 268,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "rule": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 16,
+   "tn": 268,
+   "precision": 1.0,
+   "recall": 0.5294117647058824
+  },
+  "without_fakeable": {
+   "tp": 31,
+   "fp": 5,
+   "fn": 3,
+   "tn": 263,
+   "precision": 0.8611111111111112,
+   "recall": 0.9117647058823529,
+   "features": [
+    "events_per_active_hour",
+    "kill_gap_cv",
+    "mean_kill_gap_s",
+    "hours_of_day_active",
+    "longest_session_h",
+    "active_days"
+   ],
+   "auc_roc": 0.9962686567164178,
+   "auc_pr": 0.9733673150016705
+  },
+  "importance": [
+   [
+    "trade_partners",
+    0.34746569431739843
+   ],
+   [
+    "chat_share",
+    0.20838076375350964
+   ],
+   [
+    "mean_kill_gap_s",
+    0.1672298484088069
+   ],
+   [
+    "kill_gap_cv",
+    0.08210368110325973
+   ],
+   [
+    "events_per_active_hour",
+    0.06286767817761342
+   ],
+   [
+    "deaths_per_100_kills",
+    0.03882055817459219
+   ],
+   [
+    "quest_share",
+    0.03359888030491932
+   ],
+   [
+    "zones_visited",
+    0.02579594074865375
+   ],
+   [
+    "hours_of_day_active",
+    0.014162393596695196
+   ],
+   [
+    "longest_session_h",
+    0.011938972930777324
+   ],
+   [
+    "gold_out_share",
+    0.0059090156813123695
+   ],
+   [
+    "active_days",
+    0.001726572802461795
+   ]
+  ],
+  "flagged_total": 100
+ },
+ "report": {
+  "receivers": [
+   {
+    "to_player": "p00865",
+    "gold_received": 1270264,
+    "from_flagged": 20
+   },
+   {
+    "to_player": "p00562",
+    "gold_received": 1047181,
+    "from_flagged": 18
+   },
+   {
+    "to_player": "p00193",
+    "gold_received": 1033429,
+    "from_flagged": 19
+   },
+   {
+    "to_player": "p00481",
+    "gold_received": 936836,
+    "from_flagged": 21
+   },
+   {
+    "to_player": "p00177",
+    "gold_received": 409352,
+    "from_flagged": 12
+   },
+   {
+    "to_player": "p00393",
+    "gold_received": 267263,
+    "from_flagged": 10
+   }
+  ],
+  "loot_share": [
+   {
+    "date": "2026-11-02",
+    "all": 2792523,
+    "flagged": 1335825
+   },
+   {
+    "date": "2026-11-03",
+    "all": 2886992,
+    "flagged": 1377006
+   },
+   {
+    "date": "2026-11-04",
+    "all": 2833881,
+    "flagged": 1323457
+   },
+   {
+    "date": "2026-11-05",
+    "all": 3051561,
+    "flagged": 1301959
+   },
+   {
+    "date": "2026-11-06",
+    "all": 2886681,
+    "flagged": 1300694
+   },
+   {
+    "date": "2026-11-07",
+    "all": 208818,
+    "flagged": 33740
+   }
+  ],
+  "economy": [
+   {
+    "date": "2026-11-02",
+    "zone": "Emberfall",
+    "gold_looted": 616904,
+    "gold_from_quests": 637098,
+    "gold_spent_at_vendors": 267151
+   },
+   {
+    "date": "2026-11-02",
+    "zone": "Glasswood",
+    "gold_looted": 587578,
+    "gold_from_quests": 563051,
+    "gold_spent_at_vendors": 256542
+   },
+   {
+    "date": "2026-11-02",
+    "zone": "Hollow Peaks",
+    "gold_looted": 494717,
+    "gold_from_quests": 604131,
+    "gold_spent_at_vendors": 260697
+   },
+   {
+    "date": "2026-11-02",
+    "zone": "Saltmarsh",
+    "gold_looted": 566683,
+    "gold_from_quests": 604262,
+    "gold_spent_at_vendors": 258177
+   },
+   {
+    "date": "2026-11-02",
+    "zone": "Sunken Vault",
+    "gold_looted": 526641,
+    "gold_from_quests": 578427,
+    "gold_spent_at_vendors": 250488
+   },
+   {
+    "date": "2026-11-03",
+    "zone": "Emberfall",
+    "gold_looted": 637299,
+    "gold_from_quests": 657127,
+    "gold_spent_at_vendors": 264495
+   },
+   {
+    "date": "2026-11-03",
+    "zone": "Glasswood",
+    "gold_looted": 608941,
+    "gold_from_quests": 614120,
+    "gold_spent_at_vendors": 259217
+   },
+   {
+    "date": "2026-11-03",
+    "zone": "Hollow Peaks",
+    "gold_looted": 528420,
+    "gold_from_quests": 682235,
+    "gold_spent_at_vendors": 286221
+   },
+   {
+    "date": "2026-11-03",
+    "zone": "Saltmarsh",
+    "gold_looted": 591337,
+    "gold_from_quests": 653954,
+    "gold_spent_at_vendors": 307948
+   },
+   {
+    "date": "2026-11-03",
+    "zone": "Sunken Vault",
+    "gold_looted": 520995,
+    "gold_from_quests": 616599,
+    "gold_spent_at_vendors": 258158
+   },
+   {
+    "date": "2026-11-04",
+    "zone": "Emberfall",
+    "gold_looted": 651504,
+    "gold_from_quests": 650413,
+    "gold_spent_at_vendors": 265839
+   },
+   {
+    "date": "2026-11-04",
+    "zone": "Glasswood",
+    "gold_looted": 535282,
+    "gold_from_quests": 595208,
+    "gold_spent_at_vendors": 246457
+   },
+   {
+    "date": "2026-11-04",
+    "zone": "Hollow Peaks",
+    "gold_looted": 508610,
+    "gold_from_quests": 600456,
+    "gold_spent_at_vendors": 265413
+   },
+   {
+    "date": "2026-11-04",
+    "zone": "Saltmarsh",
+    "gold_looted": 612257,
+    "gold_from_quests": 646531,
+    "gold_spent_at_vendors": 289662
+   },
+   {
+    "date": "2026-11-04",
+    "zone": "Sunken Vault",
+    "gold_looted": 526228,
+    "gold_from_quests": 648083,
+    "gold_spent_at_vendors": 267383
+   },
+   {
+    "date": "2026-11-05",
+    "zone": "Emberfall",
+    "gold_looted": 660045,
+    "gold_from_quests": 681518,
+    "gold_spent_at_vendors": 294130
+   },
+   {
+    "date": "2026-11-05",
+    "zone": "Glasswood",
+    "gold_looted": 529309,
+    "gold_from_quests": 633621,
+    "gold_spent_at_vendors": 268127
+   },
+   {
+    "date": "2026-11-05",
+    "zone": "Hollow Peaks",
+    "gold_looted": 572947,
+    "gold_from_quests": 630275,
+    "gold_spent_at_vendors": 276344
+   },
+   {
+    "date": "2026-11-05",
+    "zone": "Saltmarsh",
+    "gold_looted": 669816,
+    "gold_from_quests": 730171,
+    "gold_spent_at_vendors": 307870
+   },
+   {
+    "date": "2026-11-05",
+    "zone": "Sunken Vault",
+    "gold_looted": 619444,
+    "gold_from_quests": 689923,
+    "gold_spent_at_vendors": 309184
+   },
+   {
+    "date": "2026-11-06",
+    "zone": "Emberfall",
+    "gold_looted": 694726,
+    "gold_from_quests": 674884,
+    "gold_spent_at_vendors": 300817
+   },
+   {
+    "date": "2026-11-06",
+    "zone": "Glasswood",
+    "gold_looted": 600467,
+    "gold_from_quests": 614231,
+    "gold_spent_at_vendors": 273141
+   },
+   {
+    "date": "2026-11-06",
+    "zone": "Hollow Peaks",
+    "gold_looted": 527543,
+    "gold_from_quests": 663750,
+    "gold_spent_at_vendors": 285547
+   },
+   {
+    "date": "2026-11-06",
+    "zone": "Saltmarsh",
+    "gold_looted": 538393,
+    "gold_from_quests": 581225,
+    "gold_spent_at_vendors": 276139
+   },
+   {
+    "date": "2026-11-06",
+    "zone": "Sunken Vault",
+    "gold_looted": 525552,
+    "gold_from_quests": 647081,
+    "gold_spent_at_vendors": 277454
+   },
+   {
+    "date": "2026-11-07",
+    "zone": "Emberfall",
+    "gold_looted": 39242,
+    "gold_from_quests": 46243,
+    "gold_spent_at_vendors": 20283
+   },
+   {
+    "date": "2026-11-07",
+    "zone": "Glasswood",
+    "gold_looted": 39739,
+    "gold_from_quests": 43931,
+    "gold_spent_at_vendors": 26859
+   },
+   {
+    "date": "2026-11-07",
+    "zone": "Hollow Peaks",
+    "gold_looted": 37753,
+    "gold_from_quests": 43825,
+    "gold_spent_at_vendors": 21978
+   },
+   {
+    "date": "2026-11-07",
+    "zone": "Saltmarsh",
+    "gold_looted": 50725,
+    "gold_from_quests": 45844,
+    "gold_spent_at_vendors": 28613
+   },
+   {
+    "date": "2026-11-07",
+    "zone": "Sunken Vault",
+    "gold_looted": 41359,
+    "gold_from_quests": 44062,
+    "gold_spent_at_vendors": 26158
+   }
+  ],
+  "history": [
+   {
+    "table": "bronze/events_raw",
+    "version": 0,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "2526835",
+     "numFiles": "50"
+    }
+   },
+   {
+    "table": "bronze/events_raw",
+    "version": 1,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "678033",
+     "numFiles": "7"
+    }
+   },
+   {
+    "table": "silver/events",
+    "version": 0,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "0",
+     "numFiles": "0"
+    }
+   },
+   {
+    "table": "silver/events",
+    "version": 1,
+    "operation": "MERGE",
+    "metrics": {
+     "numOutputRows": "2497005",
+     "numTargetRowsInserted": "2497005",
+     "numSourceRows": "2497005"
+    }
+   },
+   {
+    "table": "silver/events",
+    "version": 2,
+    "operation": "MERGE",
+    "metrics": {
+     "numOutputRows": "669868",
+     "numTargetRowsInserted": "669868",
+     "numSourceRows": "670018"
+    }
+   },
+   {
+    "table": "silver/events",
+    "version": 3,
+    "operation": "OPTIMIZE",
+    "metrics": {
+     "numAddedFiles": "6",
+     "numRemovedFiles": "7"
+    }
+   },
+   {
+    "table": "silver/rejects",
+    "version": 0,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "5139",
+     "numFiles": "4"
+    }
+   },
+   {
+    "table": "silver/rejects",
+    "version": 1,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "1299",
+     "numFiles": "4"
+    }
+   },
+   {
+    "table": "gold/player_features",
+    "version": 0,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "998",
+     "numFiles": "6"
+    }
+   },
+   {
+    "table": "gold/bot_scores",
+    "version": 0,
+    "operation": "WRITE",
+    "metrics": {
+     "numOutputRows": "998",
+     "numFiles": "3"
+    }
+   }
+  ],
+  "top_scores": [
+   {
+    "player_id": "p00047",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 316.61290322580646,
+    "kill_gap_cv": 0.26530058641233684,
+    "mean_kill_gap_s": 13.978746227157398,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 14,
+    "longest_session_h": 5.617831944492128,
+    "gold_out_share": 0.8921902117320375,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.1802687643395608,
+    "active_days": 4
+   },
+   {
+    "player_id": "p00050",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 369.6363636363636,
+    "kill_gap_cv": 0.3148486462106823,
+    "mean_kill_gap_s": 12.349155145081493,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 20,
+    "longest_session_h": 5.928268888857629,
+    "gold_out_share": 0.9252162285194037,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.2636435539151068,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00059",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 516.3333333333334,
+    "kill_gap_cv": 0.14837876984915907,
+    "mean_kill_gap_s": 9.225456582620588,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 12,
+    "longest_session_h": 7.990520277818044,
+    "gold_out_share": 0.9457199008419501,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.1762388554841385,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00061",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 376.51851851851853,
+    "kill_gap_cv": 0.3351729367874764,
+    "mean_kill_gap_s": 11.790288275392324,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 19,
+    "longest_session_h": 6.776390555567212,
+    "gold_out_share": 0.8730196505065615,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.23775558725630053,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00064",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 286.03125,
+    "kill_gap_cv": 0.06127609102107454,
+    "mean_kill_gap_s": 16.493071327876272,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 19,
+    "longest_session_h": 5.903908888896306,
+    "gold_out_share": 0.8844015882019285,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.22867194371152155,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00083",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 263.0769230769231,
+    "kill_gap_cv": 0.134849284250499,
+    "mean_kill_gap_s": 17.81272048230385,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 23,
+    "longest_session_h": 5.814054722189903,
+    "gold_out_share": 0.8655378653862353,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.20331560838285892,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00088",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 504.27777777777777,
+    "kill_gap_cv": 0.3136485049904829,
+    "mean_kill_gap_s": 10.240452726127138,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 23,
+    "longest_session_h": 6.609927499956555,
+    "gold_out_share": 0.9658735605887288,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.17779358165170236,
+    "active_days": 6
+   },
+   {
+    "player_id": "p00092",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 425.2857142857143,
+    "kill_gap_cv": 0.34709535572948924,
+    "mean_kill_gap_s": 11.459996753659345,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 17,
+    "longest_session_h": 7.456278333332803,
+    "gold_out_share": 0.9539992076418541,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.21630390698932,
+    "active_days": 4
+   },
+   {
+    "player_id": "p00096",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 337.42857142857144,
+    "kill_gap_cv": 0.3758968623461218,
+    "mean_kill_gap_s": 14.67244994841288,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 14,
+    "longest_session_h": 5.618356944455041,
+    "gold_out_share": 0.9116665483206703,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.1718213058419244,
+    "active_days": 3
+   },
+   {
+    "player_id": "p00105",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 480.0,
+    "kill_gap_cv": 0.21712976816092922,
+    "mean_kill_gap_s": 9.794537992058347,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 20,
+    "longest_session_h": 5.3462050000164245,
+    "gold_out_share": 0.9472601685034867,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.2236226875381175,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00136",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 257.42105263157896,
+    "kill_gap_cv": 0.12397628441658241,
+    "mean_kill_gap_s": 17.945662371979164,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 16,
+    "longest_session_h": 5.52611388888624,
+    "gold_out_share": 0.898731071228267,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.09897723523589574,
+    "active_days": 4
+   },
+   {
+    "player_id": "p00147",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 288.60526315789474,
+    "kill_gap_cv": 0.12205816138070823,
+    "mean_kill_gap_s": 15.546380573971645,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 17,
+    "longest_session_h": 4.40140416668521,
+    "gold_out_share": 0.9393020695377448,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.1028957812729678,
+    "active_days": 5
+   }
+  ],
+  "reject_reasons": {
+   "not readable as an event": 6438
+  }
+ },
+ "generated": {
+  "events": 3173166,
+  "duplicates": 31702,
+  "late": 12374,
+  "broken": 6438,
+  "players": 1000,
+  "bots": 100,
+  "mules": 6,
+  "days": 5,
+  "seed": 7,
+  "files": 382,
+  "lines": 3204868
+ },
+ "mules": [
+  "p00177",
+  "p00193",
+  "p00393",
+  "p00481",
+  "p00562",
+  "p00865"
+ ],
+ "machine": {
+  "python": "3.12.3",
+  "cores": 4,
+  "system": "Linux"
+ }
+}

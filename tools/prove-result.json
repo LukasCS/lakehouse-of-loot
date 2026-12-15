@@ -1,0 +1,77 @@
+{
+ "events_invented": 3173166,
+ "lines_written": 3204868,
+ "files": 382,
+ "duplicates_sent": 31702,
+ "late_events": 12374,
+ "broken_lines": 6438,
+ "bronze_lines": 3204868,
+ "silver_events": 3166873,
+ "rejects": 6438,
+ "batch_1_files": 288,
+ "batch_2_files": 94,
+ "rerun_files": 0,
+ "merge_skipped_in_batch_2": 150,
+ "silver_versions": {
+  "0": 0,
+  "1": 2497005,
+  "2": 3166873,
+  "3": 3166873
+ },
+ "files_before_after_optimize": [
+  7,
+  6
+ ],
+ "test_players": 302,
+ "test_bots": 34,
+ "all_features": {
+  "auc_roc": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "tp_fp_fn": [
+   34,
+   0,
+   0
+  ]
+ },
+ "without_fakeable": {
+  "auc_roc": 0.996,
+  "precision": 0.861,
+  "recall": 0.912,
+  "tp_fp_fn": [
+   31,
+   5,
+   3
+  ]
+ },
+ "hand_rule": {
+  "precision": 1.0,
+  "recall": 0.529,
+  "tp_fp_fn": [
+   18,
+   0,
+   16
+  ]
+ },
+ "top_receivers_that_are_mules": "6 of 6",
+ "seconds": {
+  "bronze_batch_1": 17.6,
+  "silver_batch_1": 55.8,
+  "bronze_batch_2": 5.0,
+  "silver_batch_2": 22.8,
+  "bronze_batch_3": 1.1,
+  "optimize": 13.4,
+  "time_travel": 3.4,
+  "gold": 13.2,
+  "model": 14.3,
+  "report": 6.8,
+  "total": 153.9,
+  "generate": 30.5
+ },
+ "spark": "3.5.4",
+ "machine": {
+  "python": "3.12.3",
+  "cores": 4,
+  "system": "Linux"
+ }
+}

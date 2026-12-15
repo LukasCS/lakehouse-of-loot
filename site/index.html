@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakehouse of Loot: run report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Lakehouse of Loot</h1>
+  <p>Report of one recorded run: invented logs of a small online game go through bronze, silver and gold Delta tables on local Spark, then a model looks for bots.
+     Every number on this page is read from <a href="report.json">report.json</a>, the file <code>python tools/prove.py</code> wrote. Databricks itself was not used; the logs, players and bots are invented.</p>
+</header>
+<main>
+  <section><h2>From raw lines to clean events</h2><div id="flow" class="cards"></div><div id="batches"></div></section>
+  <section><h2>Finding bots</h2><p class="note">Tested on players the model never saw. The bots were planted by the generator, so these scores say how well the code finds these invented bots, not real ones.</p><div id="models"></div><div id="importance"></div></section>
+  <section><h2>Where the bots' gold went</h2><div id="receivers"></div><div id="loot"></div></section>
+  <section><h2>Delta table history</h2><div id="timetravel"></div><div id="history"></div></section>
+  <section><h2>Players the model rates most likely to be bots</h2><div id="top"></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>
