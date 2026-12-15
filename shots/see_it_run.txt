@@ -1,0 +1,18 @@
+invented 582,629 events from 300 players (30 bots), 588,289 lines in 234 files
+PASS  landing files hold the 588,289 lines the generator wrote
+:: loading settings :: url = jar:file:/home/user/venv/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+PASS  bronze keeps every line: 588,289 of 588,289
+PASS  two ingest batches read new files: 143 then 91
+PASS  running the ingest again reads 0 files and adds 0 lines
+PASS  silver holds one row per unique readable event: 581,463 (Python count 581,463)
+PASS  every broken line went to rejects: 1188 (generator broke 1188)
+PASS  MERGE skipped 41 duplicates whose first copy came in batch 1
+PASS  no event_id appears twice in silver
+PASS  old client times (epoch ms) and new client times (ISO text) both became one timestamp column
+PASS  time travel: silver version 1 has 368,686 rows (batch 1), latest has 581,463
+PASS  gold has one feature row for each of the 296 players seen in silver
+PASS  model with all features: AUC 1.000 on 85 held-out players
+PASS  model without the easy-to-fake features: AUC 0.985, precision 0.67, recall 0.80
+PASS  the 2 accounts that received the most gold from flagged players are the planted mules
+
+14 of 14 checks passed in 112 s
