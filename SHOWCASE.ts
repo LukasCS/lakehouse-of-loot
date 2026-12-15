@@ -11,7 +11,7 @@
     kinds: ['backend', 'game'],
     stack: ['Delta Lake 3.3', 'Apache Spark 3.5 (PySpark, MLlib)', 'Python', 'GitHub Actions'],
     live: { url: 'https://lukascs.github.io/lakehouse-of-loot/', label: 'Open the run report', embed: true },
-    checks: ['14 of 14 checks: every layer recounted in plain Python from the raw files, rerun adds nothing, time travel, planted mules found.', 'Full-size run: 3,204,868 lines in, 3,166,873 unique events out, 6,438 rejects, 154 s on 4 cores.', '6 tests: repeatable generator, parsing and rejects, idempotent ingest and MERGE, a field that appears halfway.'],
+    checks: ['14 of 14 checks: every layer recounted in plain Python from the raw files, rerun adds nothing, time travel, planted mules found.', 'Full-size run: 3,204,868 lines in, 3,166,873 unique events out, 6,438 rejects, 76.4 s on 16 Spark cores (laptop, Linux container).', '6 tests: repeatable generator, parsing and rejects, idempotent ingest and MERGE, a field that appears halfway.'],
     shots: [
       { file: 'lakehouse-of-loot-1', alt: 'Precision and recall of three ways to find the planted bots: all features, timing features only, and a hand rule.' },
     ],
