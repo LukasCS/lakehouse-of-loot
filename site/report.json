@@ -1,5 +1,7 @@
 {
  "spark": "3.5.4",
+ "spark_master": "local[16]",
+ "spark_cores": 16,
  "batches": [
   {
    "batch": 1,
@@ -30,18 +32,18 @@
   }
  ],
  "timings_s": {
-  "bronze_batch_1": 17.6,
-  "silver_batch_1": 55.8,
-  "bronze_batch_2": 5.0,
-  "silver_batch_2": 22.8,
-  "bronze_batch_3": 1.1,
-  "optimize": 13.4,
-  "time_travel": 3.4,
-  "gold": 13.2,
-  "model": 14.3,
-  "report": 6.8,
-  "total": 153.9,
-  "generate": 30.5
+  "bronze_batch_1": 9.5,
+  "silver_batch_1": 28.2,
+  "bronze_batch_2": 2.0,
+  "silver_batch_2": 10.7,
+  "bronze_batch_3": 0.4,
+  "optimize": 5.8,
+  "time_travel": 1.5,
+  "gold": 5.8,
+  "model": 8.4,
+  "report": 3.6,
+  "total": 76.4,
+  "generate": 24.1
  },
  "optimize": {
   "files_before": 7,
@@ -97,57 +99,57 @@
     "longest_session_h",
     "active_days"
    ],
-   "auc_roc": 0.9962686567164178,
-   "auc_pr": 0.9733673150016705
+   "auc_roc": 0.9965978928884986,
+   "auc_pr": 0.9747976994174714
   },
   "importance": [
    [
     "trade_partners",
-    0.34746569431739843
+    0.33872862937343223
    ],
    [
     "chat_share",
-    0.20838076375350964
+    0.22155079095631805
    ],
    [
     "mean_kill_gap_s",
-    0.1672298484088069
+    0.1626432039159335
    ],
    [
     "kill_gap_cv",
-    0.08210368110325973
+    0.09162138028100708
    ],
    [
     "events_per_active_hour",
-    0.06286767817761342
+    0.07028876940323779
    ],
    [
     "deaths_per_100_kills",
-    0.03882055817459219
-   ],
-   [
-    "quest_share",
-    0.03359888030491932
+    0.03321593845025822
    ],
    [
     "zones_visited",
-    0.02579594074865375
+    0.027778035348827917
+   ],
+   [
+    "quest_share",
+    0.020341253333241455
    ],
    [
     "hours_of_day_active",
-    0.014162393596695196
+    0.015096328056100039
    ],
    [
     "longest_session_h",
-    0.011938972930777324
+    0.008994519772810383
    ],
    [
     "gold_out_share",
-    0.0059090156813123695
+    0.007573516505279912
    ],
    [
     "active_days",
-    0.001726572802461795
+    0.0021676346035535555
    ]
   ],
   "flagged_total": 100
@@ -436,7 +438,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "2526835",
-     "numFiles": "50"
+     "numFiles": "61"
     }
    },
    {
@@ -445,7 +447,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "678033",
-     "numFiles": "7"
+     "numFiles": "23"
     }
    },
    {
@@ -492,7 +494,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "5139",
-     "numFiles": "4"
+     "numFiles": "16"
     }
    },
    {
@@ -501,7 +503,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "1299",
-     "numFiles": "4"
+     "numFiles": "14"
     }
    },
    {
@@ -510,7 +512,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "998",
-     "numFiles": "6"
+     "numFiles": "8"
     }
    },
    {
@@ -519,7 +521,7 @@
     "operation": "WRITE",
     "metrics": {
      "numOutputRows": "998",
-     "numFiles": "3"
+     "numFiles": "8"
     }
    }
   ],
@@ -576,6 +578,23 @@
     "active_days": 5
    },
    {
+    "player_id": "p00060",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 450.56666666666666,
+    "kill_gap_cv": 0.5014230796486979,
+    "mean_kill_gap_s": 10.42792871615389,
+    "zones_visited": 1,
+    "chat_share": 0.0,
+    "quest_share": 0.0,
+    "hours_of_day_active": 11,
+    "longest_session_h": 6.461555555595292,
+    "gold_out_share": 0.9085979563388027,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 0.262091970455087,
+    "active_days": 5
+   },
+   {
     "player_id": "p00061",
     "p_bot": 1.0,
     "flagged": true,
@@ -607,6 +626,23 @@
     "gold_out_share": 0.8844015882019285,
     "trade_partners": 1,
     "deaths_per_100_kills": 0.22867194371152155,
+    "active_days": 5
+   },
+   {
+    "player_id": "p00074",
+    "p_bot": 1.0,
+    "flagged": true,
+    "events_per_active_hour": 556.96,
+    "kill_gap_cv": 0.530664637257204,
+    "mean_kill_gap_s": 9.673122700183123,
+    "zones_visited": 5,
+    "chat_share": 0.03526285550129273,
+    "quest_share": 0.020899166906061476,
+    "hours_of_day_active": 7,
+    "longest_session_h": 6.354528333346049,
+    "gold_out_share": 0.0208071401925973,
+    "trade_partners": 1,
+    "deaths_per_100_kills": 2.39513205592957,
     "active_days": 5
    },
    {
@@ -693,40 +729,6 @@
     "trade_partners": 1,
     "deaths_per_100_kills": 0.2236226875381175,
     "active_days": 5
-   },
-   {
-    "player_id": "p00136",
-    "p_bot": 1.0,
-    "flagged": true,
-    "events_per_active_hour": 257.42105263157896,
-    "kill_gap_cv": 0.12397628441658241,
-    "mean_kill_gap_s": 17.945662371979164,
-    "zones_visited": 1,
-    "chat_share": 0.0,
-    "quest_share": 0.0,
-    "hours_of_day_active": 16,
-    "longest_session_h": 5.52611388888624,
-    "gold_out_share": 0.898731071228267,
-    "trade_partners": 1,
-    "deaths_per_100_kills": 0.09897723523589574,
-    "active_days": 4
-   },
-   {
-    "player_id": "p00147",
-    "p_bot": 1.0,
-    "flagged": true,
-    "events_per_active_hour": 288.60526315789474,
-    "kill_gap_cv": 0.12205816138070823,
-    "mean_kill_gap_s": 15.546380573971645,
-    "zones_visited": 1,
-    "chat_share": 0.0,
-    "quest_share": 0.0,
-    "hours_of_day_active": 17,
-    "longest_session_h": 4.40140416668521,
-    "gold_out_share": 0.9393020695377448,
-    "trade_partners": 1,
-    "deaths_per_100_kills": 0.1028957812729678,
-    "active_days": 5
    }
   ],
   "reject_reasons": {
@@ -755,8 +757,8 @@
   "p00865"
  ],
  "machine": {
-  "python": "3.12.3",
-  "cores": 4,
+  "python": "3.12.16",
+  "cores": 24,
   "system": "Linux"
  }
 }
