@@ -248,6 +248,10 @@ def train_model(spark: SparkSession, lake: Path, labels_csv: Path, seed: int = 4
     # Split by player, the same way every run: 70 % to learn, 30 % to test.
     data = data.withColumn("bucket", F.abs(F.hash("player_id")) % 100)
     train, test = data.where(F.col("bucket") < 70), data.where(F.col("bucket") >= 70)
+    # The forest draws its bootstrap samples per partition, so the same seed gave a different model when the
+    # training rows were spread over a different number of partitions (4 cores vs 16 cores). One sorted
+    # partition makes the model the same on every machine; the training set is only a few hundred rows.
+    train = train.orderBy("player_id").coalesce(1)
 
     def fit(cols):
         return Pipeline(stages=[
@@ -333,7 +337,8 @@ def time_travel(spark: SparkSession, lake: Path) -> dict:
 
 def run_all(landing: Path, lake: Path, labels: Path, until_first: str, until_last: str) -> dict:
     spark = spark_session()
-    run: dict = {"spark": spark.version, "batches": [], "timings_s": {}}
+    run: dict = {"spark": spark.version, "spark_master": spark.sparkContext.master,
+                 "spark_cores": spark.sparkContext.defaultParallelism, "batches": [], "timings_s": {}}
     t0 = time.perf_counter()
 
     def timed(key, fn, *a):
