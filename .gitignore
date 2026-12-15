@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+work/
+spark-warehouse/
+metastore_db/
+derby.log
