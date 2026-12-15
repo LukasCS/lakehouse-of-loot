@@ -32,7 +32,7 @@ fetch("report.json").then((r) => r.json()).then((d) => {
     [fmt(d.silver_rows), "unique events in silver after parsing and MERGE"],
     [fmt(rejects), `broken lines in silver/rejects (the generator broke ${fmt(g.broken)})`],
     [fmt(g.duplicates), "events the generator sent twice"],
-    [d.timings_s.total + " s", "whole pipeline on 4 cores, generator not counted"],
+    [d.timings_s.total + " s", `whole pipeline on ${d.spark_cores ? d.spark_cores + " Spark cores" : "local Spark"}, generator not counted`],
   ].map(([v, t]) => `<div class="card"><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join("");
   $("batches").innerHTML = table(["Batch", "New files", "Lines", "Readable", "Duplicates in batch", "Rejects", "Inserted by MERGE", "Already in silver"],
     b.map((x) => [x.batch, x.new_files, fmt(x.lines), x.readable_events != null ? fmt(x.readable_events) : "-",

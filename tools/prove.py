@@ -56,7 +56,8 @@ def main() -> int:
         "hand_rule": {"precision": round(r["precision"], 3), "recall": round(r["recall"], 3), "tp_fp_fn": [r["tp"], r["fp"], r["fn"]]},
         "top_receivers_that_are_mules": f"{mule_hits} of {len(run['mules'])}",
         "seconds": run["timings_s"],
-        "spark": run["spark"], "machine": run["machine"],
+        "spark": run["spark"], "spark_master": run["spark_master"], "spark_cores": run["spark_cores"],
+        "machine": run["machine"],
     }
     (ROOT / "tools" / "prove-result.json").write_text(json.dumps(out, indent=1))
     for k, v in out.items():
